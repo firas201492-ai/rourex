@@ -1,0 +1,6 @@
+{
+  "name": "ميزان — نظام المحاسبة المحلي وبوابة التقارير",
+  "description": "نظام محاسبة محلي بقاعدة بيانات SQLite على الجهاز مع بوابة تقارير وفواتير عن بُعد وتجهيز للربط مع واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
